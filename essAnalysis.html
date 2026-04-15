@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESS Analysis</title>
+    <link rel="stylesheet" href="css/sub.css">
+    <script src="https://kit.fontawesome.com/63b8cec292.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header id="header">
+        <div class="inner">
+            <ul>
+                <li>
+                    <a href="dashboard_2.html">
+                        <img src="images/dashboard_icon.png" alt="대시보드">
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="analysis.html" class="on">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        <span>Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://a2cb-202-187-237-169.ngrok-free.app/" target="_blank">
+                        <i class="fa-solid fa-car"></i>
+                        <span>EVC</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-user"></i>
+                        <span>User Information</span>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-bell"></i></a></li>
+                <li><a href="#"><i class="fa-solid fa-right-from-bracket"></i></a></li>
+            </ul>
+        </div>
+    </header>
+    <main id="main" class="flexLayout">
+        <div class="snb">
+            <ul>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-desktop"></i>
+                        <span>Consumption<br>Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-wrench"></i>
+                        <span>Facilities Breakdown</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="solarAnalysis.html">
+                        <i class="fa-solid fa-solar-panel"></i>
+                        <span>Solar Analysis</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="essAnalysis.html">
+                        <i class="fa-solid fa-battery-three-quarters"></i>
+                        <span>ESS Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Category Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-column"></i>
+                        <span>Energy Inquiry</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-building"></i>
+                        <span>Consumption Inquiry<br>(Per Unit Area)</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i><img src="images/consumption_icon.jpg"></i>
+                        <span>Consumption By<br>Period</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i><img src="images/monitor_icon.jpg"></i>
+                        <span>Load Monitoring</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        <span>Forecast Inquiry</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>ZEB Grade</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i><img src="images/environmental_icon.jpg" width="17"></i>
+                        <span>Environmental<br>Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>Report</span>
+                    </a>
+                </li>
+            </ul>
+            <button id="mMenuBtn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <div class="essWrap">
+            <div class="inner">
+                <h1 class="pageTit">ESS Analysis</h1>
+                <div class="content">
+                    <div class="topContent">
+                        <div class="section">
+                            <div class="top">
+                                <h2 class="title">ESS Status <span class="todayDate">YYYY.MM.DD</span></h2>
+                            </div>
+                            <div class="center">
+                                <div class="leftCont">
+                                    <div class="layout">
+                                        <h3>Battery Status</h3>
+                                        <div>
+                                            <img src="images/battery_img.png" alt="배터리">
+                                            <span>32.5kWh</span>
+                                        </div>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Battery Life</h3>
+                                        <p><strong>98</strong>%</p>
+                                    </div>
+                                </div>
+                                <div class="rightCont">
+                                    <div class="layout">
+                                        <h3>Stored Today</h3>
+                                        <p><strong>15.5</strong>kWh</p>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Consumed Today</h3>
+                                        <p><strong>20.5</strong>kWh</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="result">
+                                <p><strong>3.29</strong> USD</p>
+                                <span>Expected cost reduction</span>
+                            </div>
+                        </div>
+                        <div class="threeBox">
+                            <div class="batteryInfo">
+                                <h2 class="title">Battery Info</h2>
+                                <div class="boxWrap">
+                                    <ul>
+                                        <li>
+                                            <span>Model Name</span>
+                                            <p class="state">10H/Prime</p>
+                                        </li>
+                                        <li>
+                                            <span>Battery Type</span>
+                                            <p class="state">Lithium Ion</p>
+                                        </li>
+                                        <li>
+                                            <span>Battery Capacity</span>
+                                            <p class="state">9.6kWh</p>
+                                        </li>
+                                        <li>
+                                            <span>Number of Batteries</span>
+                                            <p class="state">6</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="flexBox">
+                                <div class="section">
+                                    <h2 class="title">Control</h2>
+                                    <div>
+                                        <img src="images/on.png" alt="on" class="light">
+                                        <span>Store</span>
+                                    </div>
+                                    <img src="images/switch_on.png" alt="switch on" class="switch">
+                                </div>
+                                <div class="section">
+                                    <h2 class="title">Control</h2>
+                                    <div>
+                                        <img src="images/off.png" alt="off" class="light">
+                                        <span>Consume</span>
+                                    </div>
+                                    <img src="images/switch_off.png" alt="switch off" class="switch">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section">
+                            <h2 class="title">Inverter Info</h2>
+                            <img src="images/inverter.png" alt="인버터" class="size-s">
+                            <div class="inverterInfo">
+                                <ul>
+                                    <li>
+                                        <span>Maximum AC Output Power (W)
+                                        </span>
+                                        <p class="state">5000 / 6000</p>
+                                    </li>
+                                    <li>
+                                        <span>Maximum PV Input Power (W)</span>
+                                        <p class="state">7500 / 9750</p>
+                                    </li>
+                                    <li>
+                                        <span>Max. Input Current per MPPT (A)</span>
+                                        <p class="state">13</p>
+                                    </li>
+                                    <li>
+                                        <span>Number of MPPT</span>
+                                        <p class="state">3 / 4</p>
+                                    </li>
+                                    <li>
+                                        <span>Compatible Battery</span>
+                                        <p class="state">10H Prime / 16H Prime</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="botmContent">
+                        <div class="section">
+                            <div class="top">
+                                <h2 class="title">Battery Flow Status</h2>
+                                <ul class="selectDate">
+                                    <li><span>Day</span></li>
+                                    <li><span>Week</span></li>
+                                    <li class="active"><span>Month</span></li>
+                                    <li><span>Year</span></li>
+                                </ul>
+                            </div>
+                            <div class="graphWrap">
+                                <img src="images/ess_battery_graph.jpg" alt="battery flow status graph">
+                                <ul class="labelWrap">
+                                    <li>
+                                        <span class="square green"></span>
+                                        <span class="desc">Stored</span>
+                                    </li>
+                                    <li>
+                                        <span class="square blue"></span>
+                                        <span class="desc">Consumed</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

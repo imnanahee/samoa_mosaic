@@ -1,0 +1,164 @@
+.inner {
+    margin: 0 16px;
+    padding-bottom: 13px;
+    position: relative;
+}
+
+#header {
+    height: 60px;
+    background-color: $bg;
+
+    .inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 60px;
+        line-height: 60px;
+
+        ul {
+            display: flex;
+        }
+
+        a {
+            display: flex;
+            position: relative;
+            align-items: center;
+            color: #3d4247;
+            padding: 0 15px;
+            height: 60px;
+            line-height: 60px;
+
+            &.on {
+                span {
+                    opacity: 1;
+                }
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    left: 0;
+                    bottom: 0;
+                    height: 3px;
+                    background: #465fe3;
+                    width: 100%;
+                }
+            }
+        }
+
+        i {
+            font-size: 1.2em;
+        }
+
+        span {
+            display: inline-block;
+            font-size: 0.88em;
+            color: $white;
+            opacity: 0.5;
+            margin-left: 10px;
+
+            @include labtop {
+                @include blind;
+            }
+        }
+    }
+}
+
+.snb {
+    background: $bg;
+
+    @include mobile {
+        background: transparent;
+    }
+
+    ul {
+        min-width: 240px;
+        transition: min-width 0.4s ease;
+
+        @include labtop {
+            min-width: 70px;
+            transition: all 0.4s ease;
+
+            &:hover {
+                min-width: 240px;
+                transition: all 0.4s ease;
+
+                span {
+                    display: block;
+                }
+            }
+
+            // li.active {
+            //     margin-right: $mr;
+            // }
+
+            span {
+                display: none;
+            }
+        }
+
+        @include mobile {
+            display: none;
+        }
+    }
+
+    li {
+        line-height: 18px;
+        margin-bottom: $mr;
+
+        &.active {
+            background: $br;
+            border-top-right-radius: 8px;
+            border-bottom-right-radius: 8px;
+            margin-right: 5px;
+
+            a {
+                color: $white;
+            }
+        }
+
+        &:hover:not(.active) {
+            a {
+                background: #212629;
+                border-top-right-radius: 8px;
+                border-bottom-right-radius: 8px;
+                margin-right: 17px;
+                transition: all 0.4s ease;
+            }
+        }
+    }
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        color: $font;
+        font-size: 0.9rem;
+        font-weight: 600;
+        padding: 15px 20px 15px 24px;
+
+        i {
+            width: 20px;
+            font-size: 1rem;
+        }
+    }
+
+    #mMenuBtn {
+        display: none;
+
+        @include mobile {
+            display: block;
+            background: #272b30;
+            color: $white;
+            height: 40px;
+            width: 80px;
+            border-radius: 0 5px 20px 0;
+            text-align: center;
+            font-size: 1.15em;
+            cursor: pointer;
+
+            &:hover {
+                opacity: 0.6;
+            }
+        }
+    }
+  }

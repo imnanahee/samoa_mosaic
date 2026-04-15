@@ -1,0 +1,598 @@
+@import 'common';
+
+#main.flexLayout {
+    display: flex;
+    align-items: stretch;
+
+    @include mobile {
+        display: inherit;
+    }
+  }
+
+  .pageTit {
+      font-size: 1.9rem;
+      font-weight: 500;
+      color: $white;
+      margin-top: 20px;
+  }
+
+  .topContent {
+    display: flex;
+    gap: 10px;
+    color: $white;
+    margin-bottom: 8px;
+    padding-top: 10px;
+  }
+
+  .labelWrap {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    li {
+        display: flex;
+        margin-bottom: 13px;
+
+        .square {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 2px;
+            margin-right: 12px;
+
+            &.blue {
+                background: #455cdc;
+            }
+
+            &.green {
+                background: #44d1a7
+            }
+
+            &.opacity {
+                opacity: 0.5;
+            }
+        }
+
+        .desc {
+            display: inline-block;
+            color: $point;
+            font-weight: 700;
+        }
+    }
+}
+
+
+.essWrap {
+    width: calc(100% - 240px);
+
+    .size-s {
+        margin: 10px auto;
+        width: 350px;
+        padding: 0 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .content {
+        margin-top: 15px;
+    }
+
+    .topContent {
+        gap: 18px;
+        margin-bottom: 18px;
+
+        > .section {
+            &:first-child {
+                flex-basis: calc(100% - 55%);
+
+                @include labtop {
+                    flex: 1;
+                }
+            }
+
+            &:last-child {
+                flex-basis: 100%;
+            }
+        }
+
+        @include labtop {
+            flex-wrap: wrap;
+        }
+    }
+
+    .layout {
+        span {
+            margin-top: $mr;
+        }
+    }
+
+    .result {
+        margin-top: 8px;
+    }
+
+    .botmContent {
+        .section {
+            &:first-child {
+                flex-basis: 100%;
+            }
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    .section {
+        &:first-child {
+            .center {
+                display: flex;
+                justify-content: center;
+                gap: $mr;
+                margin-top: 25px;
+
+                @include tablet {
+                    flex-direction: column;
+                }
+            }
+        }
+    }
+
+    .boxWrap {
+        li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: $white;
+            padding: 8px 0;
+            box-sizing: border-box;
+            font-size: 0.9rem;
+        }
+    }
+
+    .inverterInfo {
+        li {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            box-sizing: border-box;
+            font-size: 0.9rem;
+        }
+    }
+
+    .selectDate {
+        margin-top: 10px;
+
+        li {
+            color: $white;
+        }
+    }
+
+    .labelWrap {
+        margin-top: 30px;
+    }
+
+    @include labtop {
+        width: calc(100% - 70px);
+
+        .center {
+            > * {
+                flex: 1;
+            }
+        }
+    }
+}
+
+.boxWrap {
+    margin-top: 25px;
+}
+
+.threeBox {
+    flex-basis: calc(100% - 50%);
+
+    .flexBox {
+        display: flex;
+        gap: 18px;
+        height: 100%;
+
+        .section {
+            flex: 1;
+            max-height: calc(100% - 47.9%);
+
+            div {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            span {
+                font-size: 0.95rem;
+            }
+
+            &:first-child {
+                span {
+                    color: #74d63f;
+                }
+            }
+
+            &:last-child {
+                span {
+                    color: #de4949;
+                }
+            }
+        }
+
+        .light {
+            width: 70px;
+            height: auto;
+        }
+
+        .switch {
+            width: 70px;
+            height: auto;
+            margin: 0 auto;
+        }
+    }
+}
+
+.batteryInfo {
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #1a1d1f;
+    border-radius: $mr;
+    margin-bottom: 18px;
+}
+
+
+.solarWrap {
+    width: calc(100% - 240px);
+
+    p.desc {
+        color: $point;
+        font-weight: 500;
+        font-size: 0.9rem;
+        margin-top: 10px;
+        word-break: keep-all;
+        line-height: 20px;
+    }
+
+    .setting {
+        margin: 20px 0;
+    }
+
+    .selectOption {
+        height: 50px;
+        line-height: 50px;
+        width: 220px;
+        max-width: 220px;
+    }
+
+    .topContent {
+        gap: 18px;
+        margin-bottom: 18px;
+
+        .section {
+            &:first-child {
+                flex-basis: calc(100% - 50%);
+            }
+
+            &:nth-child(2) {
+                flex-basis: calc(100% - 50%);
+            }
+
+            &:last-child {
+                flex-basis: calc(100% - 60%);
+            }
+
+            &.tableDiv {
+                padding: 20px 20px 0;
+            }
+
+            img {
+                width: 200px;
+                height: auto;
+                margin: 30px auto;
+            }
+        }
+
+        @include labtop {
+            flex-direction: column;
+        }
+    }
+
+    .section {
+        border-radius: 5px;
+    }
+
+    table {
+        width: 100%;
+        margin-top: 20px;
+
+        tr {
+            border-bottom: 1px solid $br;
+
+            &:last-child {
+                border-bottom: 0;
+            }
+        }
+
+        th {
+            background: $br;
+            color: $point;
+            border: 1px solid $bg;
+            border-width: 0 1px;
+            height: 70px;
+            vertical-align: middle;
+        }
+
+        td {
+            height: 70px;
+            color: $white;
+            text-align: center;
+            vertical-align: middle;
+            font-size: 1.1em;
+            font-weight: 700;
+
+            &.period {
+                font-weight: normal;
+            }
+        }
+    }
+
+    .centerContent {
+        .section {
+            margin-bottom: 18px;
+        }
+
+        .graphWrap {
+            margin-top: 30px;
+
+            img {
+                width: 100%;
+                height: auto;
+                margin-top: 10px;
+            }
+        }
+
+        .selectWrap {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .selectDate {
+            margin: 0;
+        }
+
+        .selectOption {
+            height: 35px;
+            line-height: 35px;
+            color: $point;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-left: $mr;
+        }
+
+        .searchBtn {
+            border: 2px solid $br;
+            color: $point;
+            border-radius: $mr;
+            height: 35px;
+            line-height: 31px;
+            margin-left: 5px;
+            padding: 0 0.65rem;
+            box-sizing: border-box;
+            cursor: pointer;
+        }
+
+        .my {
+            margin: 30px 0;
+        }
+    }
+
+    .sensorWrap {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+        gap: 18px;
+
+        .box {
+            background: #16181a;
+            border-radius: $mr;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        > * {
+            flex: 1;
+        }
+
+        table {
+            th {
+                height: 50px;
+            }
+
+            td {
+                height: 50px;
+            }
+
+            .normal {
+                font-weight: normal;
+            }
+        }
+
+        .boxWrap {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 18px;
+            margin-top: 0;
+
+            .box {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                height: 100%;
+                color: $white;
+            }
+
+            @include labtop {
+                flex-basis: 100%;
+            }
+        }
+
+        .titWrap {
+            display: flex;
+            align-items: center;
+            gap: $mr;
+
+            h3 {
+                font-size: 1rem;
+                font-weight: 600;
+                margin-bottom: 0;
+                color: $white;
+            }
+        }
+
+        .contWrap {
+            text-align: right;
+
+            span {
+                display: inline-block;
+                margin-top: 0.25rem;
+                color: $point;
+                font-weight: 600;
+            }
+        }
+
+        @include labtop {
+            flex-wrap: wrap;
+        }
+    }
+
+    .efficiency {
+        margin-top: 25px;
+
+        .imgWrap {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .cellCont {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+
+            h3 {
+                font-size: 0.95rem;
+            }
+        }
+
+        .cell:last-child {
+            padding: 0 15px;
+        }
+
+        strong {
+            color: $white;
+            font-size: 0.9rem;
+        }
+
+        @include labtop {
+            .box:first-child {
+                flex-basis: 100%;
+            }
+        }
+    }
+
+    .gaugeWrap {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 25px;
+        margin: 30px 0;
+        padding-bottom: 30px;
+        border-bottom: 1px solid #323436;
+
+        .gray, .blue {
+            padding: 12px 16px;
+            border-radius: 4px;
+            color: $white;
+            box-sizing: border-box;
+            font-weight: 600;
+            line-height: 20px;
+        }
+
+        .gray {
+            background: $point;
+        }
+
+        .blue {
+            background: #455ddc;
+        }
+
+        .lineBar {
+            position:relative;
+            width: 5px;
+            height: 150px;
+            background: $point;
+            border-radius: 4px;
+
+            span {
+                display: inline-block;
+                width: 16px;
+                height: 16px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background-color: #455ddc;
+                border-radius: 4px;
+            }
+        }
+    }
+
+    .downBtn {
+        display: inline-block;
+        position: absolute;
+        right: 20px;
+        border: 2px solid $br;
+        color: $point;
+        border-radius: $mr;
+        height: 35px;
+        line-height: 31px;
+        margin-left: 5px;
+        padding: 0 0.65rem;
+        box-sizing: border-box;
+        cursor: pointer;
+    }
+
+    @include labtop {
+        width: calc(100% - 70px);
+    }
+
+    @include mobile {
+        width: 100%;
+    }
+}
+
+
+// mediaQuery
+@include desktop {
+
+}
+
+@include labtop {
+
+}
+
+@include tablet-labtop {
+
+}
+
+@include tablet {
+
+}
+
+@include mobile {
+
+}

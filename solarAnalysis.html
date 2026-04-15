@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Analysis</title>
+    <link rel="stylesheet" href="css/sub.css" type="text/css">
+    <script src="https://kit.fontawesome.com/63b8cec292.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header id="header">
+        <div class="inner">
+            <ul>
+                <li>
+                    <a href="dashboard_2.html">
+                        <img src="images/dashboard_icon.png" alt="대시보드">
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="solarAnalysis.html" class="on">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        <span>Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://a2cb-202-187-237-169.ngrok-free.app/" target="_blank">
+                        <i class="fa-solid fa-car"></i>
+                        <span>EVC</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-user"></i>
+                        <span>User Information</span>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-bell"></i></a></li>
+                <li><a href="#"><i class="fa-solid fa-right-from-bracket"></i></a></li>
+            </ul>
+        </div>
+    </header>
+    <main id="main" class="flexLayout">
+        <div class="snb">
+            <ul>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-desktop"></i>
+                        <span>Consumption<br>Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-wrench"></i>
+                        <span>Facilities Breakdown</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="solarAnalysis.html">
+                        <i class="fa-solid fa-solar-panel"></i>
+                        <span>Solar Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="essAnalysis.html">
+                        <i class="fa-solid fa-battery-three-quarters"></i>
+                        <span>ESS Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Category Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-chart-column"></i>
+                        <span>Energy Inquiry</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-building"></i>
+                        <span>Consumption Inquiry<br>(Per Unit Area)</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-sharp fa-solid fa-calendar-clock"></i>
+                        <!-- <i><img src="images/consumption_icon.jpg"></i> -->
+                        <span>Consumption By<br>Period</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-desktop"></i>
+                        <!-- <i><img src="images/monitor_icon.jpg"></i> -->
+                        <span>Load Monitoring</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        <span>Forecast Inquiry</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>ZEB Grade</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i><img src="images/environmental_icon.jpg" width="17"></i>
+                        <span>Environmental<br>Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>Report</span>
+                    </a>
+                </li>
+            </ul>
+            <button id="mMenuBtn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <div class="solarWrap">
+            <div class="inner">
+                <h1 class="pageTit">Solar Analaysis</h1>
+                <p class="desc">Explore comprehensive data and valuable information about your solar power generation and its conversion efficiency.</p>
+                <div class="setting">
+                    <div class="selectOption">
+                        <p>EPS</p>
+                        <i class="fa-solid fa-caret-down" aria-hidden="true"></i>
+                        <ul class="optionList" style="display: none;">
+                            <li class="active">All</li>
+                            <li>Floor 1</li>
+                            <li>Floor B1</li>
+                            <li>Others</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="topContent">
+                        <div class="section">
+                            <h2 class="title">Power Balance Graph</h2>
+                            <img src="images/solar_power_graph.jpg" alt="power balance graph">
+                            <ul class="labelWrap">
+                                <li>
+                                    <span class="square blue"></span>
+                                    <span class="desc">Consumption (1,364.97 kWh)</span>
+                                </li>
+                                <li>
+                                    <span class="square green"></span>
+                                    <span class="desc">Production (132.71 kWh)</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section">
+                            <h2 class="title">Real-time Production Efficiency</h2>
+                            <img src="images/solar_realtime_graph.jpg" alt="real-time production efficiency">
+                            <ul class="labelWrap">
+                                <li>
+                                    <span class="square blue"></span>
+                                    <span class="desc">Production (> 100%)</span>
+                                </li>
+                                <li>
+                                    <span class="square green"></span>
+                                    <span class="desc">Production (0% - 100%)</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section tableDiv">
+                            <h2 class="title">Total Production Chart</h2>
+                            <table class="center">
+                                <thead>
+                                    <tr>
+                                        <th width="33.33%">Period</th>
+                                        <th>Consumption<br>(kWh)</th>
+                                        <th>Production<br>(kWh)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="period">Daily</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="period">Monthly</td>
+                                        <td>1,364.97</td>
+                                        <td>132.71</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="period">Yearly</td>
+                                        <td>1,364.97</td>
+                                        <td>132.71</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="centerContent">
+                        <div class="section">
+                            <h2 class="title">Detailed Graph</h2>
+                            <span class="downBtn"><i class="fa-solid fa-download"></i></span>
+                            <div class="graphWrap">
+                                <div class="selectWrap">
+                                    <ul class="selectDate">
+                                        <li><span>Minute</span></li>
+                                        <li><span>Hourly</span></li>
+                                        <li class="active"><span>Daily</span></li>
+                                        <li><span>Monthly</span></li>
+                                        <li><span>Yearly</span></li>
+                                    </ul>
+                                    <div class="selectOption">2024/01/01 ~ 2024/01/31 <i class="fa-solid fa-calendar-week"></i></div>
+                                    <span class="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></span>
+                                </div>
+                                <img src="images/solar_detail_graph.jpg" alt="detailed graph" class="my">
+                                <ul class="labelWrap">
+                                    <li>
+                                        <span class="square green opacity"></span>
+                                        <span class="desc">Saving</span>
+                                    </li>
+                                    <li>
+                                        <span class="square blue"></span>
+                                        <span class="desc">Consumption</span>
+                                    </li>
+                                    <li>
+                                        <span class="square green"></span>
+                                        <span class="desc">Production</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="section">
+                            <h2 class="title">Solar Generation Status</h2>
+                            <p class="desc">You can interact with the graph to view your solar status much more in detail by selecting the solar sensor.</p>
+                            <div class="graphWrap">
+                                <img src="images/solar_generation_status.jpg" alt="solar generation status" class="my">
+                                <ul class="labelWrap">
+                                    <li>
+                                        <span class="square green"></span>
+                                        <span class="desc">Total Production Efficiency</span>
+                                    </li>
+                                    <li>
+                                        <span class="square blue"></span>
+                                        <span class="desc">Total Production</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="section">
+                            <h2 class="title">Solar Generation Sensor Status Breakdown</h2>
+                            <p class="desc">View currently selected solar sensor's breakdown in detail.</p>
+                            <div class="sensorWrap">
+                                <div class="boxWrap">
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <img src="images/solar_icon_1.jpg" alt="icon1">
+                                            <h3>Total DC Generation</h3>
+                                        </div>
+                                        <div class="contWrap">
+                                            <p><strong>284,191.59 kW</strong></p>
+                                            <span>Installed For: 112 Days 2 Hours</span>
+                                        </div>
+                                    </div>
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <img src="images/solar_icon_2.jpg" alt="icon3">
+                                            <h3>Total AC Power Generation</h3>
+                                        </div>
+                                        <div class="contWrap">
+                                            <p><strong>279,978.92 kW</strong></p>
+                                            <span>Installed For: 112 Days 2 Hours</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box tableDiv">
+                                    <div class="titWrap">
+                                        <img src="images/solar_icon_3.jpg" alt="icon3">
+                                        <h3>Detailed Status (DC)</h3>
+                                    </div>
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th width="50%">Item</th>
+                                                <th>Total</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Voltage (V)</td>
+                                                <td class="normal">750</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Current (A)</td>
+                                                <td class="normal">0</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Electricity (kW)</td>
+                                                <td class="normal">0</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Power Factor (%)</td>
+                                                <td class="normal">-</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Frequency (Hz)</td>
+                                                <td class="normal">-</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="box">
+                                    <div class="titWrap">
+                                        <img src="images/solar_icon_4.jpg" alt="icon4">
+                                        <h3>Detailed Status (AC)</h3>
+                                    </div>
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Item</th>
+                                                <th>Total</th>
+                                                <th>R</th>
+                                                <th>S</th>
+                                                <th>T</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Voltage (V)</td>
+                                                <td class="normal">0</td>
+                                                <td class="normal">394</td>
+                                                <td class="normal">398</td>
+                                                <td class="normal">395</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Current (A)</td>
+                                                <td class="normal">0</td>
+                                                <td class="normal">0</td>
+                                                <td class="normal">0</td>
+                                                <td class="normal">0</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Electricity (kW)</td>
+                                                <td class="normal">0</td>
+                                                <td class="normal">-</td>
+                                                <td class="normal">-</td>
+                                                <td class="normal">-</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Power Factor (%)</td>
+                                                <td class="normal">0</td>
+                                                <td class="normal">-</td>
+                                                <td class="normal">-</td>
+                                                <t class="normal"d>-</t>
+                                            </tr>
+                                            <tr>
+                                                <td>Frequency (Hz)</td>
+                                                <td class="normal">499</td>
+                                                <td class="normal">-</td>
+                                                <td class="normal">-</td>
+                                                <td class="normal">-</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <img src="images/solar_sensor_status.jpg" alt="solar generation production graph" class="my">
+                            <ul class="labelWrap">
+                                <li>
+                                    <span class="square blue"></span>
+                                    <span class="desc">Production</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section">
+                            <h2 class="title">Efficiency Status</h2>
+                            <p class="desc">Check out the currrently selected solar sensor's generation efficiency status.</p>
+                            <div class="sensorWrap efficiency">
+                                <div class="box">
+                                    <div class="cell">
+                                        <div class="titWrap">
+                                            <img src="images/solar_icon_5.jpg" alt="icon5">
+                                            <h3>Production Efficiency Status</h3>
+                                        </div>
+                                        <div class="gaugeWrap">
+                                            <p class="gray">Generated DC<br>0 kWh</p>
+                                            <p class="lineBar"><span class="range"></span></p>
+                                            <p class="blue">Generated AC<br>0 kWh</p>
+                                        </div>
+                                    </div>
+                                    <div class="cell">
+                                        <div class="cellCont">
+                                            <div class="titWrap">
+                                                <img src="images/solar_icon_6.jpg" alt="icon6">
+                                                <h3>Production Efficiency</h3>
+                                            </div>
+                                            <strong>0 %</strong>
+                                        </div>
+                                        <div class="cellCont">
+                                            <div class="titWrap">
+                                                <img src="images/solar_icon_7.jpg" alt="icon7">
+                                                <h3>Conversion Efficiency</h3>
+                                            </div>
+                                            <strong>0%</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="titWrap">
+                                        <img src="images/solar_icon_8.jpg" alt="icon1">
+                                        <h3>Production Efficiency (DC/AC)</h3>
+                                    </div>
+                                    <div class="imgWrap">
+                                        <img src="images/solar_semicircle.jpg" alt="" class="my">
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="titWrap">
+                                        <img src="images/solar_icon_9.jpg" alt="icon1">
+                                        <h3>Inverter Operation Rate</h3>
+                                    </div>
+                                    <div class="imgWrap">
+                                        <img src="images/solar_semicircle.jpg" alt="" class="my">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

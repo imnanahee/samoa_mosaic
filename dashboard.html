@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <script src="https://kit.fontawesome.com/63b8cec292.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header id="header">
+        <div class="inner">
+            <ul>
+                <li>
+                    <a href="dashboard_2.html" class="on">
+                        <img src="images/dashboard_icon.png" alt="대시보드">
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="solarAnalysis.html">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        <span>Analysis</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://a2cb-202-187-237-169.ngrok-free.app/" target="_blank">
+                        <i class="fa-solid fa-car"></i>
+                        <span>EVC</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-user"></i>
+                        <span>User Information</span>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-bell"></i></a></li>
+                <li><a href="#"><i class="fa-solid fa-right-from-bracket"></i></a></li>
+            </ul>
+        </div>
+    </header>
+    <main id="main" class="eps">
+        <div class="inner">
+            <div class="tabMenuWrap">
+                <div class="tabMenu">
+                    <div class="plus"><span><i class="fa-solid fa-plus"></i></span></div>
+                    <div class="epsBtn active" data-tab="eps1"><span>eps1</span></div>
+                    <div class="epsBtn" data-tab="eps2"><span>eps2</span></div>
+                    <div class="epsBtn" data-tab="eps3"><span>eps3</span></div>
+                </div>
+                <ul class="rightMenu">
+                    <li>
+                        <a href="javascript:void(0)">
+                            <img src="images/mode_icon.png" alt="play">
+                            <span>Play Transition</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0)">
+                            <img src="images/mode_icon.png" alt="editor">
+                            <span>Editor Mode</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="content">
+                <div id="eps1" class="active">
+                    <div class="topContent">
+                        <div class="section flexMedium">
+                            <div class="top">
+                                <h2 class="title">EPS</h2>
+                                <span class="set"><i class="fa-solid fa-gear"></i></span>
+                            </div>
+                            <div class="center my">
+                                <div class="todayIs">
+                                    <div class="today">
+                                        <span class="todayDateWithDay">2024.01.24 Wendesday</span>
+                                        <p class="currentTime text-l">13:43<span>:35</span></p>
+                                    </div>
+                                </div>
+                                <span class="line"></span>
+                                <div class="inline">
+                                    <div class="weather">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <span>ONE ST LUMANA'I BUILDING AMERICAN SAMOA EPS</span>
+                                        <div class="temperatures">
+                                            <p class="text-l"><span>23.3</span> °</p>
+                                            <img src="images/weather.png" alt="날씨">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="botm">
+                                <div class="humidity">
+                                    <p>Humidity</p>
+                                    <span class="blue">63%</span>
+                                </div>
+                                <span class="line"></span>
+                                <div class="dust">
+                                    <p>PM 10 Fine Dust</p>
+                                    <span class="green">Bad</span>
+                                </div>
+                                <span class="line"></span>
+                                <div class="ultraDust">
+                                    <p>PM 2.5 Micro Fine Dust</p>
+                                    <span class="orange">Bad</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section flexSmall">
+                            <div class="top">
+                                <h2 class="title">EV Charger Status <span class="todayDate">YYYY.MM.DD</span></h2>
+                            </div>
+                            <ul class="center column">
+                                <li>
+                                    <span>Charger Status</span>
+                                    <p class="state green"><i class="fa-solid fa-bolt-lightning"></i> Occupied</p>
+                                </li>
+                                <li>
+                                    <span>Energy consumed today</span>
+                                    <p><strong>350</strong> kWh</p>
+                                </li>
+                                <li>
+                                    <span>Vehicles charged today</span>
+                                    <p>7</p>
+                                </li>
+                            </ul>
+                            <div class="result">
+                                <p><strong>140</strong> USD</p>
+                                <span>Daily revenue</span>
+                            </div>
+                        </div>
+                        <div class="section flexLarge">
+                            <div class="top">
+                                <h2 class="title">By Purpose <span class="todayDate">2024.01.22</span></h2>
+                                <div class="setting">
+                                    <div class="selectOption">
+                                        <p>All</p>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                        <ul class="optionList">
+                                            <li class="active">All</li>
+                                            <li>Floor 1</li>
+                                            <li>Floor B1</li>
+                                            <li>Others</li>
+                                        </ul>
+                                    </div>
+                                    <span class="set"><i class="fa-solid fa-gear"></i></span>
+                                </div>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li class="active"><span>This Month</span></li>
+                                    <li><span>This Year</span></li>
+                                </ul>
+                                <div class="cardWrap">
+                                    <div class="card">
+                                        <div class="consumption __1">
+                                            <p><strong>65.23</strong>kWh</p>
+                                            <span>3.13%</span>
+                                        </div>
+                                        <span>Lighting</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>65.23 kWh (3.13%)</strong>
+                                                    <span>Lighting</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __2">
+                                            <p><strong>11.05</strong>kWh</p>
+                                            <span>0.53%</span>
+                                        </div>
+                                        <span>Aircon (Cold)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>11.05 kWh (0.53%)</strong>
+                                                    <span>Aircon (Cold)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __3">
+                                            <p><strong>1.66</strong>kWh</p>
+                                            <span>0.08%</span>
+                                        </div>
+                                        <span>Ventilation (Indoor)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>1.66 kWh (0.08%)</strong>
+                                                    <span>Ventilation (Indoor)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __4">
+                                            <p><strong>1,025.17</strong>kWh</p>
+                                            <span>49.22%</span>
+                                        </div>
+                                        <span>General</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>1,025.17 kWh (49.22%)</strong>
+                                                    <span>General</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __5">
+                                            <p><strong>716.19</strong>kWh</p>
+                                            <span>34.39%</span>
+                                        </div>
+                                        <span>Aircon (Compressor)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>716.19 kWh (34.39%)</strong>
+                                                    <span>Aircon (Compressor)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __6">
+                                            <p><strong>252.80</strong>kWh</p>
+                                            <span>12.14%</span>
+                                        </div>
+                                        <span>Electric Heater (General)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>252.80 kWh (12.14%)</strong>
+                                                    <span>Electric Heater (General)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __7">
+                                            <p><strong>10.75</strong>kWh</p>
+                                            <span>0.52%</span>
+                                        </div>
+                                        <span>Electric Heater (Water Pipe)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>10.75 kWh (0.52%)</strong>
+                                                    <span>Electric Heater (Water Pipe)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="botmContent">
+                        <div class="section flexFlow flexMedium">
+                            <div class="top">
+                                <h2 class="title">Production-Consumption Status</h2>
+                                <span class="set"><i class="fa-solid fa-gear" aria-hidden="true"></i></span>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li><span>This Month</span></li>
+                                    <li class="active"><span>This Year</span></li>
+                                </ul>
+                            </div>
+                            <div class="lineWrap">
+                                <div class="energyProduction">
+                                    <div class="energyWrap">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-sun lightIcon orange"></i>
+                                            <h3>Energy Production</h3>
+                                        </div>
+                                        <div class="moveUp">
+                                            <p class="state blue"><i class="fa-solid fa-caret-up"></i> 2.99%</p>
+                                            <span>Previous</span>
+                                        </div>
+                                    </div>
+                                    <div class="resultWrap">
+                                        <img src="images/eps_energy_production_line.jpg" alt="line" width="100%" height="50">
+                                        <p><strong>132.71</strong>kWh</p>
+                                    </div>
+                                </div>
+                                <div class="energyConsumption">
+                                    <div class="energyWrap">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon blue" aria-hidden="true"></i>
+                                            <h3>Energy Consumption</h3>
+                                        </div>
+                                        <div class="moveDown">
+                                            <p class="state red"><i class="fa-solid fa-caret-up"></i> 8.53%</p>
+                                            <span>Previous</span>
+                                        </div>
+                                    </div>
+                                    <div class="resultWrap">
+                                        <img src="images/eps_energy_consumption_line.jpg" alt="line" width="100%" height="50">
+                                        <p><strong>1364.97</strong>kWh</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section flexFlow flexSmall">
+                            <div class="top">
+                                <h2 class="title">ESS Status <span class="todayDate">YYYY.MM.DD</span></h2>
+                            </div>
+                            <div class="center">
+                                <div class="leftCont">
+                                    <div class="layout">
+                                        <h3>Battery Status</h3>
+                                        <div><img src="images/battery_img.png" alt="배터리"></div>
+                                        <span>32.5kWh</span>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Battery Life</h3>
+                                        <p><strong>98</strong>%</p>
+                                    </div>
+                                </div>
+                                <div class="rightCont">
+                                    <div class="layout">
+                                        <h3>Stored Today</h3>
+                                        <p><strong>15.5</strong> kWh</p>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Consumed Today</h3>
+                                        <p><strong>20.5</strong> kWh</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="result">
+                                <p><strong>3.28</strong> USD</p>
+                                <span>Expected cost reduction</span>
+                            </div>
+                        </div>
+                        <div class="section flexLarge">
+                            <div class="top">
+                                <h2 class="title">Energy Consumption Status <span class="todayDate">2024.01.22</span></h2>
+                                <div class="setting">
+                                    <div class="selectOption">
+                                        <p>All</p>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                        <ul class="optionList">
+                                            <li>All</li>
+                                            <li>Floor 1</li>
+                                            <li>Floor B1</li>
+                                            <li>Others</li>
+                                        </ul>
+                                    </div>
+                                    <span class="set"><i class="fa-solid fa-gear"></i></span>
+                                </div>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li class="active"><span>This Month</span></li>
+                                    <li><span>This Year</span></li>
+                                </ul>
+                                <div class="boxWrap">
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon blue" aria-hidden="true"></i>
+                                            <h3>Unit Consumption Per Area</h3>
+                                        </div>
+                                        <ul>
+                                            <li>
+                                                <div class="desc">
+                                                    <p>Previous</p>
+                                                    <strong class="state">360.4 kWh</strong>
+                                                </div>
+                                                <div class="progressBar">
+                                                    <span class="bar"></span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="desc">
+                                                    <p>Current</p>
+                                                    <strong class="state">0 kWh</strong>
+                                                </div>
+                                                <div class="progressBar">
+                                                    <span class="bar"></span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon purple" aria-hidden="true"></i>
+                                            <h3>Consumption Forecast</h3>
+                                        </div>
+                                        <div class="secondBox">
+                                            <div class="desc">
+                                                <p>Current</p>
+                                                <strong class="state">0 kWh</strong>
+                                            </div>
+                                            <div class="progressBar">
+                                                <span class="bar"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon green" aria-hidden="true"></i>
+                                            <h3>Expected Cost</h3>
+                                        </div>
+                                        <p><strong>13 USD</strong></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="botm">
+                                <img src="images/eps_energy_chart.jpg" alt="차트" class="mr">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="eps2">
+                    <div class="topContent">
+                        <div class="section flexMedium">
+                            <div class="top">
+                                <h2 class="title">EPS</h2>
+                                <span class="set"><i class="fa-solid fa-gear"></i></span>
+                            </div>
+                            <div class="center my">
+                                <div class="todayIs">
+                                    <div class="today">
+                                        <span class="todayDateWithDay">2024.01.24 Wendesday</span>
+                                        <p class="currentTime text-l">13:43<span>:35</span></p>
+                                    </div>
+                                </div>
+                                <span class="line"></span>
+                                <div class="inline">
+                                    <div class="weather">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <span>ONE ST LUMANA'I BUILDING AMERICAN SAMOA EPS</span>
+                                        <div class="temperatures">
+                                            <p class="text-l"><span>23.3</span> °</p>
+                                            <img src="images/weather.png" alt="날씨">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="botm">
+                                <div class="humidity">
+                                    <p>Humidity</p>
+                                    <span class="blue">63%</span>
+                                </div>
+                                <span class="line"></span>
+                                <div class="dust">
+                                    <p>PM 10 Fine Dust</p>
+                                    <span class="green">Bad</span>
+                                </div>
+                                <span class="line"></span>
+                                <div class="ultraDust">
+                                    <p>PM 2.5 Micro Fine Dust</p>
+                                    <span class="orange">Bad</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section flexLarge">
+                            <div class="top">
+                                <h2 class="title">By Purpose <span class="todayDate">2024.01.22</span></h2>
+                                <div class="setting">
+                                    <div class="selectOption">
+                                        <p>All</p>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                        <ul class="optionList">
+                                            <li class="active">All</li>
+                                            <li>Floor 1</li>
+                                            <li>Floor B1</li>
+                                            <li>Others</li>
+                                        </ul>
+                                    </div>
+                                    <span class="set"><i class="fa-solid fa-gear"></i></span>
+                                </div>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li class="active"><span>This Month</span></li>
+                                    <li><span>This Year</span></li>
+                                </ul>
+                                <div class="cardWrap">
+                                    <div class="card">
+                                        <div class="consumption __1">
+                                            <p><strong>65.23</strong>kWh</p>
+                                            <span>3.13%</span>
+                                        </div>
+                                        <span>Lighting</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>65.23 kWh (3.13%)</strong>
+                                                    <span>Lighting</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __2">
+                                            <p><strong>11.05</strong>kWh</p>
+                                            <span>0.53%</span>
+                                        </div>
+                                        <span>Aircon (Cold)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>11.05 kWh (0.53%)</strong>
+                                                    <span>Aircon (Cold)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __3">
+                                            <p><strong>1.66</strong>kWh</p>
+                                            <span>0.08%</span>
+                                        </div>
+                                        <span>Ventilation (Indoor)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>1.66 kWh (0.08%)</strong>
+                                                    <span>Ventilation (Indoor)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __4">
+                                            <p><strong>1,025.17</strong>kWh</p>
+                                            <span>49.22%</span>
+                                        </div>
+                                        <span>General</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>1,025.17 kWh (49.22%)</strong>
+                                                    <span>General</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __5">
+                                            <p><strong>716.19</strong>kWh</p>
+                                            <span>34.39%</span>
+                                        </div>
+                                        <span>Aircon (Compressor)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>716.19 kWh (34.39%)</strong>
+                                                    <span>Aircon (Compressor)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __6">
+                                            <p><strong>252.80</strong>kWh</p>
+                                            <span>12.14%</span>
+                                        </div>
+                                        <span>Electric Heater (General)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>252.80 kWh (12.14%)</strong>
+                                                    <span>Electric Heater (General)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __7">
+                                            <p><strong>10.75</strong>kWh</p>
+                                            <span>0.52%</span>
+                                        </div>
+                                        <span>Electric Heater (Water Pipe)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>10.75 kWh (0.52%)</strong>
+                                                    <span>Electric Heater (Water Pipe)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section flexSmall">
+                            <div class="top">
+                                <h2 class="title">EV Charger Status <span class="todayDate">YYYY.MM.DD</span></h2>
+                            </div>
+                            <ul class="center column">
+                                <li>
+                                    <span>Charger Status</span>
+                                    <p class="state green"><i class="fa-solid fa-bolt-lightning"></i> Occupied</p>
+                                </li>
+                                <li>
+                                    <span>Energy consumed today</span>
+                                    <p><strong>350</strong> kWh</p>
+                                </li>
+                                <li>
+                                    <span>Vehicles charged today</span>
+                                    <p>7</p>
+                                </li>
+                            </ul>
+                            <div class="result">
+                                <p><strong>140</strong> USD</p>
+                                <span>Daily revenue</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="botmContent">
+                        <div class="section flexFlow flexMedium">
+                            <div class="top">
+                                <h2 class="title">Production-Consumption Status</h2>
+                                <span class="set"><i class="fa-solid fa-gear" aria-hidden="true"></i></span>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li><span>This Month</span></li>
+                                    <li class="active"><span>This Year</span></li>
+                                </ul>
+                            </div>
+                            <div class="lineWrap">
+                                <div class="energyProduction">
+                                    <div class="energyWrap">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-sun lightIcon orange"></i>
+                                            <h3>Energy Production</h3>
+                                        </div>
+                                        <div class="moveUp">
+                                            <p class="state blue"><i class="fa-solid fa-caret-up"></i> 2.99%</p>
+                                            <span>Previous</span>
+                                        </div>
+                                    </div>
+                                    <div class="resultWrap">
+                                        <img src="images/eps_energy_production_line.jpg" alt="line" width="100%" height="50">
+                                        <p><strong>132.71</strong>kWh</p>
+                                    </div>
+                                </div>
+                                <div class="energyConsumption">
+                                    <div class="energyWrap">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon blue" aria-hidden="true"></i>
+                                            <h3>Energy Consumption</h3>
+                                        </div>
+                                        <div class="moveDown">
+                                            <p class="state red"><i class="fa-solid fa-caret-up"></i> 8.53%</p>
+                                            <span>Previous</span>
+                                        </div>
+                                    </div>
+                                    <div class="resultWrap">
+                                        <img src="images/eps_energy_consumption_line.jpg" alt="line" width="100%" height="50">
+                                        <p><strong>1364.97</strong>kWh</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section flexLarge">
+                            <div class="top">
+                                <h2 class="title">Energy Consumption Status <span class="todayDate">2024.01.22</span></h2>
+                                <div class="setting">
+                                    <div class="selectOption">
+                                        <p>All</p>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                        <ul class="optionList">
+                                            <li>All</li>
+                                            <li>Floor 1</li>
+                                            <li>Floor B1</li>
+                                            <li>Others</li>
+                                        </ul>
+                                    </div>
+                                    <span class="set"><i class="fa-solid fa-gear"></i></span>
+                                </div>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li class="active"><span>This Month</span></li>
+                                    <li><span>This Year</span></li>
+                                </ul>
+                                <div class="boxWrap">
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon blue" aria-hidden="true"></i>
+                                            <h3>Unit Consumption Per Area</h3>
+                                        </div>
+                                        <ul>
+                                            <li>
+                                                <div class="desc">
+                                                    <p>Previous</p>
+                                                    <strong class="state">360.4 kWh</strong>
+                                                </div>
+                                                <div class="progressBar">
+                                                    <span class="bar"></span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="desc">
+                                                    <p>Current</p>
+                                                    <strong class="state">0 kWh</strong>
+                                                </div>
+                                                <div class="progressBar">
+                                                    <span class="bar"></span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon purple" aria-hidden="true"></i>
+                                            <h3>Consumption Forecast</h3>
+                                        </div>
+                                        <div class="secondBox">
+                                            <div class="desc">
+                                                <p>Current</p>
+                                                <strong class="state">0 kWh</strong>
+                                            </div>
+                                            <div class="progressBar">
+                                                <span class="bar"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon green" aria-hidden="true"></i>
+                                            <h3>Expected Cost</h3>
+                                        </div>
+                                        <p><strong>13 USD</strong></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="botm">
+                                <img src="images/eps_energy_chart.jpg" alt="차트" class="mr">
+                            </div>
+                        </div>
+                        <div class="section flexFlow flexSmall">
+                            <div class="top">
+                                <h2 class="title">ESS Status <span class="todayDate">YYYY.MM.DD</span></h2>
+                            </div>
+                            <div class="center">
+                                <div class="leftCont">
+                                    <div class="layout">
+                                        <h3>Battery Status</h3>
+                                        <div><img src="images/battery_img.png" alt="배터리"></div>
+                                        <span>32.5kWh</span>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Battery Life</h3>
+                                        <p><strong>98</strong>%</p>
+                                    </div>
+                                </div>
+                                <div class="rightCont">
+                                    <div class="layout">
+                                        <h3>Stored Today</h3>
+                                        <p><strong>15.5</strong> kWh</p>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Consumed Today</h3>
+                                        <p><strong>20.5</strong> kWh</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="result">
+                                <p><strong>3.28</strong> USD</p>
+                                <span>Expected cost reduction</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="eps3">
+                    <div class="topContent">
+                        <div class="section flexSmall">
+                            <div class="top">
+                                <h2 class="title">EV Charger Status <span class="todayDate">YYYY.MM.DD</span></h2>
+                            </div>
+                            <ul class="center column">
+                                <li>
+                                    <span>Charger Status</span>
+                                    <p class="state green"><i class="fa-solid fa-bolt-lightning"></i> Occupied</p>
+                                </li>
+                                <li>
+                                    <span>Energy consumed today</span>
+                                    <p><strong>350</strong> kWh</p>
+                                </li>
+                                <li>
+                                    <span>Vehicles charged today</span>
+                                    <p>7</p>
+                                </li>
+                            </ul>
+                            <div class="result">
+                                <p><strong>140</strong> USD</p>
+                                <span>Daily revenue</span>
+                            </div>
+                        </div>
+                        <div class="section flexMedium">
+                            <div class="top">
+                                <h2 class="title">EPS</h2>
+                                <span class="set"><i class="fa-solid fa-gear"></i></span>
+                            </div>
+                            <div class="center my">
+                                <div class="todayIs">
+                                    <div class="today">
+                                        <span class="todayDateWithDay">2024.01.24 Wendesday</span>
+                                        <p class="currentTime text-l">13:43<span>:35</span></p>
+                                    </div>
+                                </div>
+                                <span class="line"></span>
+                                <div class="inline">
+                                    <div class="weather">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <span>ONE ST LUMANA'I BUILDING AMERICAN SAMOA EPS</span>
+                                        <div class="temperatures">
+                                            <p class="text-l"><span>23.3</span> °</p>
+                                            <img src="images/weather.png" alt="날씨">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="botm">
+                                <div class="humidity">
+                                    <p>Humidity</p>
+                                    <span class="blue">63%</span>
+                                </div>
+                                <span class="line"></span>
+                                <div class="dust">
+                                    <p>PM 10 Fine Dust</p>
+                                    <span class="green">Bad</span>
+                                </div>
+                                <span class="line"></span>
+                                <div class="ultraDust">
+                                    <p>PM 2.5 Micro Fine Dust</p>
+                                    <span class="orange">Bad</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section flexLarge">
+                            <div class="top">
+                                <h2 class="title">By Purpose <span class="todayDate">2024.01.22</span></h2>
+                                <div class="setting">
+                                    <div class="selectOption">
+                                        <p>All</p>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                        <ul class="optionList">
+                                            <li class="active">All</li>
+                                            <li>Floor 1</li>
+                                            <li>Floor B1</li>
+                                            <li>Others</li>
+                                        </ul>
+                                    </div>
+                                    <span class="set"><i class="fa-solid fa-gear"></i></span>
+                                </div>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li class="active"><span>This Month</span></li>
+                                    <li><span>This Year</span></li>
+                                </ul>
+                                <div class="cardWrap">
+                                    <div class="card">
+                                        <div class="consumption __1">
+                                            <p><strong>65.23</strong>kWh</p>
+                                            <span>3.13%</span>
+                                        </div>
+                                        <span>Lighting</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>65.23 kWh (3.13%)</strong>
+                                                    <span>Lighting</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __2">
+                                            <p><strong>11.05</strong>kWh</p>
+                                            <span>0.53%</span>
+                                        </div>
+                                        <span>Aircon (Cold)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>11.05 kWh (0.53%)</strong>
+                                                    <span>Aircon (Cold)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __3">
+                                            <p><strong>1.66</strong>kWh</p>
+                                            <span>0.08%</span>
+                                        </div>
+                                        <span>Ventilation (Indoor)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>1.66 kWh (0.08%)</strong>
+                                                    <span>Ventilation (Indoor)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __4">
+                                            <p><strong>1,025.17</strong>kWh</p>
+                                            <span>49.22%</span>
+                                        </div>
+                                        <span>General</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>1,025.17 kWh (49.22%)</strong>
+                                                    <span>General</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __5">
+                                            <p><strong>716.19</strong>kWh</p>
+                                            <span>34.39%</span>
+                                        </div>
+                                        <span>Aircon (Compressor)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>716.19 kWh (34.39%)</strong>
+                                                    <span>Aircon (Compressor)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __6">
+                                            <p><strong>252.80</strong>kWh</p>
+                                            <span>12.14%</span>
+                                        </div>
+                                        <span>Electric Heater (General)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>252.80 kWh (12.14%)</strong>
+                                                    <span>Electric Heater (General)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="consumption __7">
+                                            <p><strong>10.75</strong>kWh</p>
+                                            <span>0.52%</span>
+                                        </div>
+                                        <span>Electric Heater (Water Pipe)</span>
+                                        <div class="tooltip">
+                                            <ul>
+                                                <li>
+                                                    <i></i>
+                                                    <strong>10.75 kWh (0.52%)</strong>
+                                                    <span>Electric Heater (Water Pipe)</span>
+                                                </li>
+                                                <li>
+                                                    <i class="notGradient"></i>
+                                                    <p>2,082.84 kWh</p>
+                                                    <span>Total Consumption</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="botmContent">
+                        <div class="section flexLarge">
+                            <div class="top">
+                                <h2 class="title">Energy Consumption Status <span class="todayDate">2024.01.22</span></h2>
+                                <div class="setting">
+                                    <div class="selectOption">
+                                        <p>All</p>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                        <ul class="optionList">
+                                            <li>All</li>
+                                            <li>Floor 1</li>
+                                            <li>Floor B1</li>
+                                            <li>Others</li>
+                                        </ul>
+                                    </div>
+                                    <span class="set"><i class="fa-solid fa-gear"></i></span>
+                                </div>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li class="active"><span>This Month</span></li>
+                                    <li><span>This Year</span></li>
+                                </ul>
+                                <div class="boxWrap">
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon blue" aria-hidden="true"></i>
+                                            <h3>Unit Consumption Per Area</h3>
+                                        </div>
+                                        <ul>
+                                            <li>
+                                                <div class="desc">
+                                                    <p>Previous</p>
+                                                    <strong class="state">360.4 kWh</strong>
+                                                </div>
+                                                <div class="progressBar">
+                                                    <span class="bar"></span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="desc">
+                                                    <p>Current</p>
+                                                    <strong class="state">0 kWh</strong>
+                                                </div>
+                                                <div class="progressBar">
+                                                    <span class="bar"></span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon purple" aria-hidden="true"></i>
+                                            <h3>Consumption Forecast</h3>
+                                        </div>
+                                        <div class="secondBox">
+                                            <div class="desc">
+                                                <p>Current</p>
+                                                <strong class="state">0 kWh</strong>
+                                            </div>
+                                            <div class="progressBar">
+                                                <span class="bar"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon green" aria-hidden="true"></i>
+                                            <h3>Expected Cost</h3>
+                                        </div>
+                                        <p><strong>13 USD</strong></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="botm">
+                                <img src="images/eps_energy_chart.jpg" alt="차트" class="mr">
+                            </div>
+                        </div>
+                        <div class="section flexFlow flexSmall">
+                            <div class="top">
+                                <h2 class="title">ESS Status <span class="todayDate">YYYY.MM.DD</span></h2>
+                            </div>
+                            <div class="center">
+                                <div class="leftCont">
+                                    <div class="layout">
+                                        <h3>Battery Status</h3>
+                                        <div><img src="images/battery_img.png" alt="배터리"></div>
+                                        <span>32.5kWh</span>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Battery Life</h3>
+                                        <p><strong>98</strong>%</p>
+                                    </div>
+                                </div>
+                                <div class="rightCont">
+                                    <div class="layout">
+                                        <h3>Stored Today</h3>
+                                        <p><strong>15.5</strong> kWh</p>
+                                    </div>
+                                    <div class="layout">
+                                        <h3>Consumed Today</h3>
+                                        <p><strong>20.5</strong> kWh</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="result">
+                                <p><strong>3.28</strong> USD</p>
+                                <span>Expected cost reduction</span>
+                            </div>
+                        </div>
+                        <div class="section flexFlow flexMedium">
+                            <div class="top">
+                                <h2 class="title">Production-Consumption Status</h2>
+                                <span class="set"><i class="fa-solid fa-gear" aria-hidden="true"></i></span>
+                            </div>
+                            <div class="center">
+                                <ul class="selectDate">
+                                    <li><span>Today</span></li>
+                                    <li><span>This Month</span></li>
+                                    <li class="active"><span>This Year</span></li>
+                                </ul>
+                            </div>
+                            <div class="lineWrap">
+                                <div class="energyProduction">
+                                    <div class="energyWrap">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-sun lightIcon orange"></i>
+                                            <h3>Energy Production</h3>
+                                        </div>
+                                        <div class="moveUp">
+                                            <p class="state blue"><i class="fa-solid fa-caret-up"></i> 2.99%</p>
+                                            <span>Previous</span>
+                                        </div>
+                                    </div>
+                                    <div class="resultWrap">
+                                        <img src="images/eps_energy_production_line.jpg" alt="line" width="100%" height="50">
+                                        <p><strong>132.71</strong>kWh</p>
+                                    </div>
+                                </div>
+                                <div class="energyConsumption">
+                                    <div class="energyWrap">
+                                        <div class="titWrap">
+                                            <i class="fa-solid fa-bolt-lightning lightIcon blue" aria-hidden="true"></i>
+                                            <h3>Energy Consumption</h3>
+                                        </div>
+                                        <div class="moveDown">
+                                            <p class="state red"><i class="fa-solid fa-caret-up"></i> 8.53%</p>
+                                            <span>Previous</span>
+                                        </div>
+                                    </div>
+                                    <div class="resultWrap">
+                                        <img src="images/eps_energy_consumption_line.jpg" alt="line" width="100%" height="50">
+                                        <p><strong>1364.97</strong>kWh</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
